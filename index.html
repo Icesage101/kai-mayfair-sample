@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kai Mayfair | Liberated Nanyang Cooking, South Audley Street</title>
+<meta name="description" content="Kai Mayfair, 65 South Audley Street, London. Liberated Nanyang Chinese cooking in Mayfair. One dish, one screen. Reserve by email: reservations@kaimayfair.co.uk.">
+<meta property="og:title" content="Kai Mayfair | Liberated Nanyang Cooking">
+<meta property="og:description" content="One dish, one screen. A small independent restaurant on South Audley Street, Mayfair.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12100E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2312100E'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='34' fill='%23C8A24A' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12100E; --ink2:#1C1915; --ivory:#F5F0E6; --ivory2:#EDE5D3; --gold:#C8A24A; --gold-soft:#9DC79F;
+  --muted:#8C8578; --line:rgba(245,240,230,.22); --line-dark:rgba(18,16,14,.16);
+  --r-lg:20px; --r-md:14px;
+  --shadow-2:0 2px 4px rgba(0,0,0,.25),0 16px 40px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ivory);font-family:'Manrope',system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;outline:1px solid oklch(1 0 0 / 0.1);outline-offset:-1px}
+a{color:inherit}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.kicker{font-size:11px;letter-spacing:.32em;text-transform:uppercase;font-weight:800;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--gold);color:var(--ink);border:1px solid transparent;border-radius:999px;padding:14px 28px;font-family:'Manrope',sans-serif;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;text-decoration:none;position:relative;overflow:hidden;transition:transform 150ms ease-out,background 150ms ease-out,box-shadow 150ms ease-out;box-shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.35)}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);transition:left 500ms ease-out}
+.btn:hover{background:#D9B45F}
+.btn:hover::after{left:130%}
+.btn:not(:disabled):active{transform:scale(.96)}
+.btn.ghost{background:transparent;color:var(--ivory);border:1px solid var(--ivory);box-shadow:none}
+.btn.ghost:hover{background:var(--ivory);color:var(--ink)}
+/* Fixed chrome */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:18px 28px;pointer-events:none}
+.topbar a{pointer-events:auto;text-decoration:none}
+.topbar .word{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:600;letter-spacing:.28em;color:var(--ivory);text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.topbar .reserve{pointer-events:auto;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;border:1px solid rgba(245,240,230,.7);border-radius:999px;padding:10px 18px;background:rgba(18,16,14,.35);backdrop-filter:blur(6px);transition:background 150ms ease-out,color 150ms ease-out}
+.topbar .reserve:hover{background:var(--ivory);color:var(--ink)}
+.dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:12px}
+.dots button{width:11px;height:11px;border-radius:50%;border:1px solid rgba(245,240,230,.8);background:transparent;cursor:pointer;padding:0;transition:background 150ms ease-out,transform 150ms ease-out}
+.dots button[aria-current="true"]{background:var(--gold);border-color:var(--gold);transform:scale(1.35)}
+.dots button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* Chapters */
+.chapters{scroll-snap-type:y mandatory;overflow-y:auto;height:100vh;height:100svh}
+.chapter{min-height:100vh;min-height:100svh;scroll-snap-align:start;position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.chapter .bg{position:absolute;inset:0;z-index:0}
+.chapter .bg img{width:100%;height:100%;object-fit:cover;animation:kenburns 28s ease-in-out infinite alternate}
+.chapter:nth-child(even) .bg img{animation-duration:34s;animation-direction:alternate-reverse}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.12) translate(-1.5%,-1.5%)}}
+.chapter .veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,16,14,.25) 0%,rgba(18,16,14,.15) 45%,rgba(18,16,14,.88) 100%)}
+.chapter .content{position:relative;z-index:2;max-width:1180px;width:100%;margin:0 auto;padding:110px 28px 72px}
+.chapter .no{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;color:var(--gold);letter-spacing:.1em}
+.chapter h1,.chapter h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(46px,7.2vw,96px);line-height:1.02;margin:10px 0 14px}
+.chapter h1 em,.chapter h2 em{font-style:italic;color:var(--gold)}
+.chapter .line{font-size:clamp(17px,2vw,21px);max-width:560px;color:rgba(245,240,230,.92)}
+.chapter .meta{margin-top:22px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:rgba(245,240,230,.75)}
+.scroll-cue{position:absolute;z-index:3;left:50%;bottom:22px;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(245,240,230,.85);text-align:center;animation:cue 2.4s ease-in-out infinite}
+.scroll-cue::after{content:"";display:block;width:1px;height:34px;background:var(--gold);margin:8px auto 0;animation:cueLine 2.4s ease-in-out infinite}
+@keyframes cue{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes cueLine{0%{transform:scaleY(.4);transform-origin:top}50%{transform:scaleY(1)}100%{transform:scaleY(.4);transform-origin:top}}
+.seal{position:absolute;z-index:3;top:96px;right:34px;width:110px;height:110px;border:1px solid rgba(200,162,74,.85);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:15px;line-height:1.25;color:var(--gold);animation:spinSlow 40s linear infinite}
+.seal span{animation:spinSlowRev 40s linear infinite;display:block}
+@keyframes spinSlow{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes spinSlowRev{from{transform:rotate(0)}to{transform:rotate(-360deg)}}
+/* Light chapter */
+.chapter.light{background:var(--ivory);color:var(--ink)}
+.chapter.light .veil{display:none}
+.chapter.light .bg{display:none}
+.chapter.light .content{padding:110px 28px 80px}
+.chapter.light h2{color:var(--ink)}
+.chapter.light .line{color:#4A4438}
+.chapter.light .meta{color:var(--muted)}
+.chapter.light .kicker{color:#8A6D2B}
+/* Stats row */
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:38px;border-top:1px solid var(--line-dark);padding-top:28px}
+.stat .num{font-family:'Cormorant Garamond',Georgia,serif;font-size:56px;font-weight:600;color:#8A6D2B;line-height:1}
+.stat .lbl{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+/* Hours table */
+.hours{width:100%;max-width:640px;border-collapse:collapse;margin-top:26px;background:#FFFDF8;border-radius:var(--r-md);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.1)}
+.hours th,.hours td{padding:14px 18px;text-align:left;font-size:15px;border-bottom:1px solid var(--line-dark);color:var(--ink)}
+.hours th{background:var(--ink);color:var(--ivory);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.hours tr:last-child td{border-bottom:none}
+/* FAQ */
+.faq{max-width:680px;margin-top:28px}
+.faq-item{border:1px solid var(--line-dark);border-radius:var(--r-md);background:#FFFDF8;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:none;padding:17px 20px;font-family:'Cormorant Garamond',Georgia,serif;font-size:21px;font-weight:600;text-align:left;cursor:pointer;color:var(--ink)}
+.faq-q .sign{font-family:'Manrope',sans-serif;font-size:22px;color:#8A6D2B;transition:transform 250ms ease-out}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows 300ms ease-out}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a-in{overflow:hidden}
+.faq-a p{padding:0 20px 18px;color:#4A4438;font-size:15px}
+/* Reservation chapter */
+.chapter.reserve-ch{background:var(--ink2)}
+.chapter.reserve-ch .content{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;padding-top:120px}
+.chapter.reserve-ch h2{font-size:clamp(40px,5vw,64px)}
+.res-form{display:flex;flex-direction:column;gap:14px;background:rgba(245,240,230,.06);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px}
+.field label{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;margin-bottom:6px;color:rgba(245,240,230,.75)}
+.field input,.field select,.field textarea{width:100%;background:#FFFDF8;color:var(--ink);border:1px solid transparent;border-radius:10px;padding:12px 14px;font-family:'Manrope',sans-serif;font-size:15px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stepper{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#FFFDF8}
+.stepper button{width:48px;height:48px;background:none;border:none;font-size:22px;cursor:pointer;color:var(--ink);transition:background 150ms ease-out}
+.stepper button:hover{background:var(--ivory2)}
+.stepper button:not(:disabled):active{transform:scale(.96)}
+.stepper .val{flex:1;text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:600;color:var(--ink)}
+.summary{margin-top:4px;font-size:14px;color:rgba(245,240,230,.85);border-top:1px solid var(--line);padding-top:14px}
+.summary strong{color:var(--gold)}
+.confirm{display:none;background:var(--gold);color:var(--ink);border-radius:var(--r-md);padding:18px;margin-top:6px}
+.confirm.show{display:block}
+.confirm strong{font-family:'Cormorant Garamond',Georgia,serif;font-size:21px}
+.confirm p{font-size:14px;margin-top:4px}
+/* Footer strip */
+.foot{position:relative;z-index:2;background:var(--ink);border-top:1px solid var(--line);padding:26px 28px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);scroll-snap-align:start}
+.foot a{color:var(--gold);font-weight:700}
+.js-reveal{opacity:0;transform:translateY(12px);transition:opacity 300ms ease-out,transform 300ms ease-out}
+.js-reveal.in{opacity:1;transform:none}
+@media (max-width:900px){
+  .chapter.reserve-ch .content{grid-template-columns:1fr;gap:32px}
+  .stat-row{grid-template-columns:1fr;gap:18px}
+  .seal{display:none}
+  .dots{display:none}
+  .chapter .content{padding:100px 20px 64px}
+}
+@media (max-width:560px){.two-col{grid-template-columns:1fr}.topbar{padding:14px 18px}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js-reveal{opacity:1;transform:none}
+  .chapter .bg img{animation:none}
+  .chapters{scroll-snap-type:none}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="word" href="#ch1">KAI</a>
+  <a class="reserve" href="#reserve">Reserve a table</a>
+</header>
+<nav class="dots" aria-label="Chapters" id="dotNav"></nav>
+
+<main class="chapters" id="chapters">
+  <section class="chapter" id="ch1" data-title="Cover" aria-label="Kai Mayfair">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800&q=80&auto=format&fit=crop" alt="A candlelit fine dining room" loading="eager"></div>
+    <div class="veil"></div>
+    <div class="seal"><span>Liberated<br>Nanyang<br>Mayfair</span></div>
+    <div class="content">
+      <span class="kicker">65 South Audley Street, Mayfair, London</span>
+      <h1>KAI</h1>
+      <p class="line">Liberated Nanyang cooking. One dish, one screen. A small independent restaurant that has cooked Chinese food on this street since 1978.</p>
+      <p class="meta">Lunch 12:00 to 2:30pm &middot; Dinner 6:00 to 10:00pm &middot; 020 7493 8988</p>
+    </div>
+    <div class="scroll-cue">Scroll</div>
+  </section>
+
+  <section class="chapter" id="ch2" data-title="The room" aria-label="The room">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1800&q=80&auto=format&fit=crop" alt="A quiet dining room set for dinner" loading="lazy"></div>
+    <div class="veil"></div>
+    <div class="content">
+      <span class="no">02</span>
+      <h2>The room is <em>small on purpose.</em></h2>
+      <p class="line">An intimate, low lit dining room in Mayfair, with standard tables, basement seating and private party options. The largest table seats eight.</p>
+      <p class="meta">Smart casual &middot; Private parties welcome &middot; Gift vouchers available</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="ch3" data-title="The cooking" aria-label="The cooking">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=1800&q=80&auto=format&fit=crop" alt="Noodles being lifted from a bowl" loading="lazy"></div>
+    <div class="veil"></div>
+    <div class="content">
+      <span class="no">03</span>
+      <h2>Liberated <em>Nanyang.</em></h2>
+      <p class="line">Kai's cooking has its foundation in Nanyang Chinese cooking, from the South Seas of China. Respectful of the flavours from its Chinese heritage, but not bound by it. The menu is primarily specialities unique to Kai.</p>
+      <p class="meta">Executive chef Alex Chow</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="ch4" data-title="A dish" aria-label="A dish">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1800&q=80&auto=format&fit=crop" alt="A plated dish, ready to serve" loading="lazy"></div>
+    <div class="veil"></div>
+    <div class="content">
+      <span class="no">04</span>
+      <h2>Roasted Peking Duck, <em>in two courses.</em></h2>
+      <p class="line">The dish guests ask for by name, and the one the room is quietly famous for. Desserts carry the same Nanyang character, with pandan and durian among the ingredients.</p>
+      <p class="meta">Confirm price on enquiry &middot; Menus for lunch, dinner, dessert, drinks and afternoon tea</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="ch5" data-title="Afternoon tea" aria-label="Afternoon tea">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1800&q=80&auto=format&fit=crop" alt="A table set for afternoon tea" loading="lazy"></div>
+    <div class="veil"></div>
+    <div class="content">
+      <span class="no">05</span>
+      <h2>Chinese Whispers, <em>at three o'clock.</em></h2>
+      <p class="line">Kai serves The Chinese Whispers Afternoon Tea on selected days, a quieter visit that suits a meeting that does not need a full meal.</p>
+      <p class="meta">Wednesday to Sunday, 3:00 to 4:30pm &middot; Reserve it separately from lunch or dinner</p>
+    </div>
+  </section>
+
+  <section class="chapter light" id="ch6" data-title="The star" aria-label="The star">
+    <div class="content">
+      <span class="kicker">Recognition</span>
+      <h2>Fifteen years <em>with a star.</em></h2>
+      <p class="line">Kai held its Michelin star for fifteen years, and today sits at number 81 in Harden's Top 100 restaurants in the UK for 2026. The room has watched much of the Mayfair dining scene change around it, and kept cooking.</p>
+      <div class="stat-row">
+        <div class="stat"><div class="num"><span class="count" data-target="15" data-suffix="">0</span></div><div class="lbl">Years holding a Michelin star</div></div>
+        <div class="stat"><div class="num"><span class="count" data-target="81" data-prefix="No. ">0</span></div><div class="lbl">Harden's Top 100 UK, 2026</div></div>
+        <div class="stat"><div class="num"><span class="count" data-target="8" data-suffix="">0</span></div><div class="lbl">Largest table, guests</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter light" id="ch7" data-title="Visit" aria-label="Visit">
+    <div class="content">
+      <span class="kicker">Plan your visit</span>
+      <h2>When to <em>come.</em></h2>
+      <p class="line">Kai is open daily for lunch and dinner, with afternoon tea from Wednesday to Sunday. Reservations are strongly recommended, and if you expect delays or need a particular table, call ahead.</p>
+      <table class="hours">
+        <thead><tr><th>Day</th><th>Lunch</th><th>Afternoon tea</th><th>Dinner</th></tr></thead>
+        <tbody>
+          <tr><td>Monday and Tuesday</td><td>12:00 to 2:30pm</td><td>Closed</td><td>6:00 to 10:00pm</td></tr>
+          <tr><td>Wednesday to Sunday</td><td>12:00 to 2:30pm</td><td>3:00 to 4:30pm</td><td>6:00 to 10:00pm</td></tr>
+        </tbody>
+      </table>
+      <p class="meta" style="margin-top:20px">65 South Audley Street, London W1K 2QU &middot; 020 7493 8988 &middot; reservations@kaimayfair.co.uk &middot; Instagram @kaimayfair</p>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What if our plans change late?<span class="sign">+</span></button>
+          <div class="faq-a"><div class="faq-a-in"><p>Changes inside 24 hours of your booking carry a charge of &pound;60 per person. Tell the restaurant as early as you can and the team will do what it can.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How large can our party be?<span class="sign">+</span></button>
+          <div class="faq-a"><div class="faq-a-in"><p>The maximum table size is eight guests. For a larger celebration, ask about a private party booking by email or phone.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How do we book?<span class="sign">+</span></button>
+          <div class="faq-a"><div class="faq-a-in"><p>Use the reservation form on the final screen, or call 020 7493 8988, or email reservations@kaimayfair.co.uk. Your request goes by email with a reference number.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter reserve-ch" id="reserve" data-title="Reserve" aria-label="Reserve a table">
+    <div class="content">
+      <div>
+        <span class="kicker">The final screen</span>
+        <h2>Reserve <em>a table.</em></h2>
+        <p class="line">There is no online table booking on Kai's own site today, so reservations go by phone or email. This form sends your request straight to reservations@kaimayfair.co.uk with a reference.</p>
+        <p class="meta" style="margin-top:18px">Changes inside 24 hours carry a &pound;60 per person charge &middot; Maximum table size 8</p>
+      </div>
+      <form class="res-form" id="resForm" novalidate>
+        <div class="field">
+          <label>Party size</label>
+          <div class="stepper">
+            <button type="button" id="minusBtn" aria-label="One fewer guest">&minus;</button>
+            <div class="val"><span id="partyVal">2</span> guests</div>
+            <button type="button" id="plusBtn" aria-label="One more guest">+</button>
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="field"><label for="resDate">Date</label><input type="date" id="resDate" required></div>
+          <div class="field"><label for="resTime">Sitting</label>
+            <select id="resTime" required>
+              <option value="">Choose a sitting</option>
+              <option>Lunch, 12:00pm</option>
+              <option>Lunch, 1:00pm</option>
+              <option>Afternoon tea, 3:00pm</option>
+              <option>Dinner, 6:00pm</option>
+              <option>Dinner, 7:00pm</option>
+              <option>Dinner, 8:00pm</option>
+              <option>Dinner, 9:00pm</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="occasion">Occasion (optional)</label>
+          <select id="occasion">
+            <option>Just dinner</option>
+            <option>Birthday</option>
+            <option>Anniversary</option>
+            <option>Business meal</option>
+            <option>Private party enquiry</option>
+          </select>
+        </div>
+        <div class="two-col">
+          <div class="field"><label for="custName">Your name</label><input type="text" id="custName" placeholder="Full name" required></div>
+          <div class="field"><label for="custPhone">Phone</label><input type="tel" id="custPhone" placeholder="Phone number" required></div>
+        </div>
+        <div class="field"><label for="custEmail">Email</label><input type="email" id="custEmail" placeholder="you@example.com" required></div>
+        <div class="field"><label for="custNotes">Dietary needs or requests (optional)</label><textarea id="custNotes" rows="2" placeholder="For example: one vegetarian, nut allergy"></textarea></div>
+        <button class="btn" type="submit">Send reservation request</button>
+        <p class="summary" id="sumLine">Table for <strong>2 guests</strong>, date and sitting not chosen yet.</p>
+        <div class="confirm" id="confirmBox" role="status">
+          <strong>Request ready to send.</strong>
+          <p>Your reference is <span id="refCode"></span>. Your email app should open now with the request addressed to reservations@kaimayfair.co.uk. If it does not open, copy the reference and email it to reservations@kaimayfair.co.uk.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>Kai Mayfair, 65 South Audley Street, London W1K 2QU &middot; 020 7493 8988 &middot; <a href="mailto:reservations@kaimayfair.co.uk">reservations@kaimayfair.co.uk</a> &middot; Instagram @kaimayfair</span>
+    <span>Sample website built by Villesage</span>
+    <span>Photographs are illustrative stock images, not photos of Kai Mayfair.</span>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var scroller = document.getElementById('chapters');
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  // Dot navigation
+  var dotNav = document.getElementById('dotNav');
+  chapters.forEach(function(ch, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Go to chapter: ' + (ch.getAttribute('data-title') || ('Chapter ' + (i+1))));
+    b.setAttribute('aria-current', i === 0 ? 'true' : 'false');
+    b.addEventListener('click', function(){ ch.scrollIntoView({behavior: reduced ? 'auto' : 'smooth'}); });
+    dotNav.appendChild(b);
+  });
+  var dots = Array.prototype.slice.call(dotNav.children);
+  function setCurrent(idx){ dots.forEach(function(d, i){ d.setAttribute('aria-current', i === idx ? 'true' : 'false'); }); }
+  // Track current chapter
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ setCurrent(chapters.indexOf(e.target)); } });
+    }, {root: scroller, threshold: 0.55});
+    chapters.forEach(function(ch){ io.observe(ch); });
+  }
+  // Keyboard navigation between chapters
+  document.addEventListener('keydown', function(ev){
+    var tag = (document.activeElement && document.activeElement.tagName) || '';
+    if(tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if(ev.key !== 'ArrowDown' && ev.key !== 'ArrowUp' && ev.key !== 'PageDown' && ev.key !== 'PageUp') return;
+    ev.preventDefault();
+    var current = 0, best = -1;
+    chapters.forEach(function(ch, i){
+      var r = ch.getBoundingClientRect();
+      if(Math.abs(r.top) < Math.abs(best === -1 ? 1e9 : chapters[best].getBoundingClientRect().top)) { best = i; }
+    });
+    current = best < 0 ? 0 : best;
+    var next = (ev.key === 'ArrowDown' || ev.key === 'PageDown') ? Math.min(current + 1, chapters.length - 1) : Math.max(current - 1, 0);
+    chapters[next].scrollIntoView({behavior: reduced ? 'auto' : 'smooth'});
+  });
+  // Reveal on scroll, initial states set in JS only
+  var revealEls = document.querySelectorAll('.chapter .content > *');
+  revealEls.forEach(function(el){ el.classList.add('js-reveal'); });
+  if('IntersectionObserver' in window && !reduced){
+    var rio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); rio.unobserve(e.target); } });
+    }, {root: scroller, threshold: 0.2});
+    revealEls.forEach(function(el){ rio.observe(el); });
+  } else { revealEls.forEach(function(el){ el.classList.add('in'); }); }
+  // Count-up numbers
+  var counters = document.querySelectorAll('.count');
+  function runCount(el){
+    var target = parseInt(el.getAttribute('data-target'), 10);
+    var prefix = el.getAttribute('data-prefix') || '', suffix = el.getAttribute('data-suffix') || '';
+    if(reduced){ el.textContent = prefix + target + suffix; return; }
+    var start = null, dur = 1400;
+    function tick(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = prefix + Math.round(target * eased) + suffix;
+      if(p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  if('IntersectionObserver' in window){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ runCount(e.target); cio.unobserve(e.target); } });
+    }, {root: scroller, threshold: 0.5});
+    counters.forEach(function(el){ cio.observe(el); });
+  } else { counters.forEach(runCount); }
+  // FAQ accordion, one open at a time, smooth open
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); i.querySelector('.faq-q').setAttribute('aria-expanded','false'); });
+      if(!wasOpen){ item.classList.add('open'); q.setAttribute('aria-expanded','true'); }
+    });
+  });
+  // Reservation form
+  var party = 2, partyVal = document.getElementById('partyVal');
+  var resDate = document.getElementById('resDate'), resTime = document.getElementById('resTime');
+  resDate.min = new Date().toISOString().split('T')[0];
+  function syncSummary(){
+    document.getElementById('sumLine').innerHTML = 'Table for <strong>' + party + (party === 1 ? ' guest' : ' guests') + '</strong>, ' + (resDate.value ? resDate.value : 'date not chosen yet') + ', ' + (resTime.value ? resTime.value : 'sitting not chosen yet') + '.';
+  }
+  document.getElementById('minusBtn').addEventListener('click', function(){ if(party > 1){ party--; partyVal.textContent = party; syncSummary(); } });
+  document.getElementById('plusBtn').addEventListener('click', function(){ if(party < 8){ party++; partyVal.textContent = party; syncSummary(); } });
+  resDate.addEventListener('change', syncSummary);
+  resTime.addEventListener('change', syncSummary);
+  document.getElementById('resForm').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = document.getElementById('custName').value.trim();
+    var phone = document.getElementById('custPhone').value.trim();
+    var email = document.getElementById('custEmail').value.trim();
+    if(!name || !phone || !email || !resDate.value || !resTime.value){
+      alert('Please fill in your name, phone, email, date and sitting.');
+      return;
+    }
+    var d = new Date();
+    var ref = 'KAI-' + String(d.getFullYear()).slice(2) + String(d.getMonth()+1).padStart(2,'0') + String(d.getDate()).padStart(2,'0') + '-' + Math.floor(1000 + Math.random()*9000);
+    var notes = document.getElementById('custNotes').value.trim();
+    var occasion = document.getElementById('occasion').value;
+    var lines = ['Table reservation request ' + ref, '', 'Party size: ' + party + (party === 1 ? ' guest' : ' guests'), 'Date: ' + resDate.value, 'Sitting: ' + resTime.value, 'Occasion: ' + occasion, 'Name: ' + name, 'Phone: ' + phone, 'Email: ' + email];
+    if(notes) lines.push('Dietary needs or requests: ' + notes);
+    lines.push('', 'Please note: changes inside 24 hours carry a 60 pounds per person charge.', '', 'Sent from the Kai Mayfair sample website.');
+    var href = 'mailto:reservations@kaimayfair.co.uk?subject=' + encodeURIComponent('Table reservation request ' + ref + ' - ' + party + ' guests, ' + resDate.value) + '&body=' + encodeURIComponent(lines.join('\n'));
+    document.getElementById('refCode').textContent = ref;
+    document.getElementById('confirmBox').classList.add('show');
+    window.location.href = href;
+  });
+})();
+</script>
+</body>
+</html>
